@@ -1,0 +1,1 @@
+React.memo is a higher-order component that memoizes the rendered output of a functional component. It prevents unnecessary re-renders when the props haven't changed.
